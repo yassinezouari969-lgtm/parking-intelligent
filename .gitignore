@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+captures/
+venv/
+.venv/
+yolov8n.pt
